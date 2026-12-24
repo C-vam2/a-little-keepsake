@@ -52,7 +52,7 @@ async function read(n){
 }
 function setup(){
  const l=$('#letter')
- $('.cards button').forEach((b,i)=>b.append(book.labels[i]))
+ $$('.cards button').forEach((b,i)=>b.append(book.labels[i]))
  add(l,'h1',book.heading)
  book.note.forEach(p=>add(l,'p',p));add(l,'em',book.sign)
  $('#toc').add(new Option('Cover & contents',0))
